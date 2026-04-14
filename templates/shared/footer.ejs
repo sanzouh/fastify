@@ -1,0 +1,21 @@
+<script>
+    function togglePreview(id) {
+        const preview = document.getElementById(`preview-${id}`);
+        const link = event.target;
+
+        if (!preview || !link) return;
+
+        if (preview.style.display === 'none') {
+            preview.style.display = 'block';
+            link.textContent = 'Voir plus';
+        } else {
+            preview.style.display = 'none';
+            link.textContent = 'Voir moins';
+        }
+    }
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+<%- include('shared/header') %>
+
+    <div class="container py-5">
+        <div class="card">
+            <div class="card-body">
+                <h2 class="card-title mb-4">
+                    <%= post.title %>
+                </h2>
+                <p class="card-text">
+                    <%= post.content %>
+                </p>
+                <a href="/" class="btn btn-secondary mt-3">← Retour</a>
+            </div>
+        </div>
+    </div>
+
+    <%- include('shared/footer') %>

@@ -1,0 +1,13 @@
+<%- include('shared/header') %>
+
+  <div class="container py-4">
+    <h1 class="mb-4 text-center">Articles récents</h1>
+
+    <ul class="list-group list-group-flush">
+      <% for (const post of posts) { %>
+        <%- include('shared/post', { post }) %>
+          <% } %>
+    </ul>
+  </div>
+
+  <%- include('shared/footer') %>
